@@ -1,0 +1,7 @@
+D:/Pimlawan_OOP/cpp/cpp_oop06/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/cpp_oop06.dir
+D:/Pimlawan_OOP/cpp/cpp_oop06/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+D:/Pimlawan_OOP/cpp/cpp_oop06/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+D:/Pimlawan_OOP/cpp/cpp_oop06/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/list_install_components.dir
+D:/Pimlawan_OOP/cpp/cpp_oop06/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/install.dir
+D:/Pimlawan_OOP/cpp/cpp_oop06/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/install/local.dir
+D:/Pimlawan_OOP/cpp/cpp_oop06/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/install/strip.dir
